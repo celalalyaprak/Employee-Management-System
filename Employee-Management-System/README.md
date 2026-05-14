@@ -158,7 +158,7 @@ The ER diagram for the Employee Management System shows the relationships betwee
    
 ### **Contact**
 For questions or suggestions, feel free to contact:  
-Email: gwhuang24@gmail.com
+Email: celalalyaprak@gmail.com
 
 ### **Conclusion**
 Thank you for using the Employee Management System! We hope this system helps you efficiently manage employee data. If you encounter any issues or have suggestions for improvement, please reach out.
